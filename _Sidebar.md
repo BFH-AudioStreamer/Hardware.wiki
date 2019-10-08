@@ -1,5 +1,5 @@
-Home
-Concept
-Modules
-CAD
-Measurements
+- [Home](https://github.com/BFH-AudioStreamer/Hardware/wiki)
+- [Concept](https://github.com/BFH-AudioStreamer/Hardware/wiki/Concept)
+- [Modules](https://github.com/BFH-AudioStreamer/Hardware/wiki/Modules)
+- [CAD](https://github.com/BFH-AudioStreamer/Hardware/wiki/CAD)
+- [Measurements](https://github.com/BFH-AudioStreamer/Hardware/wiki/Measurements)
